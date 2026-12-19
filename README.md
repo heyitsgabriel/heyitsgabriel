@@ -19,5 +19,5 @@
 ## Encontre-me nas redes sociais || Find me around the web
 
 <p align="center">
-<a href="https://twitter.com/vamp_biel" target="blank"><img align="center" src="https://i.ibb.co/PmjM96C/Twitter.png" height="70" /></a><a href="https://www.twitch.tv/vampbiel" target="blank"><img align="center" src="https://i.ibb.co/CJzFTW/Twitch.png" height="70" /></a><a href="https://www.tiktok.com/@vampbiel2" target="blank"><img align="center" src="https://i.ibb.co/BnmFG1d/Tik-Tok.png" height="50" /></a><a href="https://www.youtube.com/channel/UCAk_qY0zASG6mDJMed8PUIQg" target="blank"><img align="center" src="https://i.ibb.co/125BW8b/Youtube.png" height="70" /></a><a href="https://www.linkedin.com/in/gabriel-da-silva-rocha-21039b234/" target="blank"><img align="center" src="https://i.ibb.co/0B9h9g2/LinkedIN.png" height="70" /></a><a href="https://www.instagram.com/vampbiel2/" target="blank"><img align="center" src="https://i.ibb.co/w6FvGC3/Instagram.png" height="80" /></a>
+<a href="https://www.linkedin.com/in/gabriel-da-silva-rocha-21039b234/" target="blank"><img align="center" src="https://i.ibb.co/0B9h9g2/LinkedIN.png" height="70" /></a><a href="https://www.instagram.com/vampbiel2/" target="blank"><img align="center" src="https://i.ibb.co/w6FvGC3/Instagram.png" height="80" /></a>
 </p>
